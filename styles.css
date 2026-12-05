@@ -678,25 +678,7 @@ section a:hover {
     transform: translateY(-0.2em);
 }
 
-/* MOBILE FOOTER */
-@media screen and (max-width: 40em) {
 
-    .footer .container {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .footer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .footer-nav ul {
-        flex-direction: column;
-        gap: 0.75em;
-    }
-
-}
 /* Social Media Icons */
 .icon-area ul {
     display: flex;
@@ -724,22 +706,7 @@ section a:hover {
 .icon-area a:hover {
     background-color: #60BC98;
 } 
-/* Mobile Layout */
-@media screen and (max-width: 40em) {
-    .footer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-    }
 
-    .footer-nav ul {
-        flex-wrap: wrap;
-        gap: 1em;
-    }
-
-    .icon-area {
-        margin-left: 0;
-    }
-}
 /* CATEGORY SECTION */
 .category-section {
     width: 100%;
@@ -1359,23 +1326,6 @@ main {
     background-position: center;
     background-repeat: no-repeat;
 }
-/* MOBILE RESPONSIVE */
-@media (max-width: 40em) {
-
-    .banner-content h1 {
-        font-size: 2.2em;
-    }
-
-    .about-section {
-        padding: 3em 1.5em;
-    }
-
-    .footer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-}
 
 
 /* FEAR SECTION */
@@ -1824,5 +1774,154 @@ main {
         flex-direction: column;
         align-items: center;
         gap: 1em;
+    }
+}
+
+
+/* ARTICLE 2 */
+.safezone-hero {
+    width: 100%;
+    padding: 5em 2em;
+    text-align: center;
+    background-color: #001E13;
+    color: #f4f7f6;
+}
+
+.safezone-hero h1 {
+    max-width: 18em;
+    margin: 0 auto 0.7em;
+    font-family: "Slackey", cursive;
+    font-size: 2.5em;
+    color: #60BC98;
+}
+
+.safezone-hero p {
+    max-width: 42em;
+    margin: 0 auto 2em;
+    font-size: 1.1em;
+    line-height: 1.8;
+}
+
+.safezone-button {
+    display: inline-block;
+    padding: 0.9em 1.8em;
+    background-color: #285b46;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border: 0.1em solid #60BC98;
+    border-radius: 0.4em;
+    transition: background-color 0.3s ease;
+}
+
+.safezone-button:hover {
+    background-color: #60BC98;
+    color: #001E13;
+}
+
+.safezone-article {
+    width: 85%;
+    max-width: 65em;
+    margin: 3em auto;
+    padding: 2em;
+    background-color: #f4f7f6;
+    color: #1d2935;
+    border-radius: 0.5em;
+    line-height: 1.8;
+}
+
+.safezone-article h2 {
+    margin: 1.5em 0 0.6em;
+    color: #285b46;
+    font-family: "Slackey", cursive;
+    font-size: 1.5em;
+}
+
+.safezone-article p {
+    margin-bottom: 1.2em;
+}
+
+.safezone-intro {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #285b46;
+}
+
+.safezone-card {
+    margin: 2em 0;
+    padding: 1.5em;
+    background-color: #ffffff;
+    border-left: 0.4em solid #60BC98;
+    border-radius: 0.4em;
+    box-shadow: 0 0.2em 0.7em rgba(0, 0, 0, 0.1);
+}
+
+.safezone-card img {
+    display: block;
+    width: 100%;
+    max-height: 22em;
+    object-fit: cover;
+    border-radius: 0.4em;
+    margin-bottom: 1.2em;
+}
+
+.safezone-card h3 {
+    color: #285b46;
+    font-size: 1.3em;
+    margin-bottom: 0.7em;
+}
+
+.safezone-list {
+    margin: 1em 0 2em;
+    padding-left: 2em;
+}
+
+.safezone-list li {
+    margin-bottom: 0.6em;
+}
+
+.safezone-more {
+    width: 85%;
+    max-width: 65em;
+    margin: 3em auto;
+    padding: 2em;
+    text-align: center;
+    background-color: #001E13;
+    color: #f4f7f6;
+    border-radius: 0.5em;
+}
+
+.safezone-more h2 {
+    font-family: "Slackey", cursive;
+    color: #60BC98;
+}
+
+.safezone-more p {
+    line-height: 1.8;
+    margin-bottom: 1.5em;
+}
+
+@media (max-width: 48em) {
+    .safezone-hero {
+        padding: 3em 1.2em;
+    }
+
+    .safezone-hero h1 {
+        font-size: 1.8em;
+    }
+
+    .safezone-article,
+    .safezone-more {
+        width: 92%;
+        padding: 1.2em;
+        margin: 2em auto;
+    }
+
+    .safezone-article h2 {
+        font-size: 1.2em;
+    }
+
+    .safezone-card {
+        padding: 1em;
     }
 }
